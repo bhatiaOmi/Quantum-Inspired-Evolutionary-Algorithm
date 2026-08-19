@@ -1,0 +1,18 @@
+{
+  "problem": {
+    "type": "qkp",
+    "n_items": 500,
+    "data_dir": "qiea/data/qkp/500_R_G_DR_25",
+    "seed": 1
+  },
+  "qiea": {
+    "pop_size": 40,
+    "generations": 300,
+    "rotation_delta": 0.02,
+    "init_theta": 0.78539816339,
+    "seed": 1
+  },
+  "output": {
+    "results_dir": "result"
+  }
+}

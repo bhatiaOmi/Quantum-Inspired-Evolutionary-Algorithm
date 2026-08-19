@@ -1,0 +1,35 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# VS Code settings (optional, but good to ignore user workspace changes)
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
+# Dynamic benchmark and evaluation results
+result/**/*.xlsx
+result/**/*.txt
+result/**/*.json
+result/runs/
+
+# Keep result directory structure in Git via empty .gitkeep files
+!result/**/.gitkeep
