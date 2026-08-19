@@ -1,5 +1,5 @@
 """
-Phase 1: Individual gate performance on knapPI_1_500_1000_1
+Phase 1: Individual gate performance on knapPI_1_500_1000_1(dataset)
   Pop=100, Gen=300, Seeds=30, each gate separately + scheduler
 """
 import os, sys, time
